@@ -3,7 +3,7 @@ type: project
 project: OPC跨境电商（TikTok泰国站）
 status: active
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-11-26
 tags: [项目, 跨境电商, TikTok, 泰国, 索引]
 one_liner: 1688 一件代发，TikTok Shop 泰国跨境店，两款车载折叠收纳箱。
 ---
@@ -69,8 +69,12 @@ one_liner: 1688 一件代发，TikTok Shop 泰国跨境店，两款车载折叠�
 **notes 同步规则（11-05）**
 每天首次对话先读 `SOUL.md` 和本 README，按此框架工作。新增规则时同步到本仓库，推之前先跟主人确认。
 
-**TikTok 产出归档规则（11-05，主人明确）**
-与 TikTok 电商相关的产出文件一律 push 到本仓库 `projects/`（进 `projects/电商运营/` 对应子目录），新文件名以当天日期开头 `YYYYMMDD_主题.md`。例外：`SKU数据台账_唯一数据源.md` 等固定名台账不改名，首行标最后更新日期。
+**产出归档规则（11-26 更新，替代 11-05 版）**
+只归档两条线，各一个固定文件，其余内容不推：
+- TikTok 跨境电商 → `projects/电商运营/TikTok跨境电商.md`
+- 小红书 → `projects/电商运营/小红书.md`
+每条 `## YYYY-MM-DD 标题`，正文三段：结论 / 依据 / 待验证，新条目加在最上面。
+不再按 `YYYYMMDD_主题.md` 单篇新建；历史文件保留不动。
 
 ## 四、目录导航
 
